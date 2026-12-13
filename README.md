@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Управление проектами, задачами, ресурсами и отчётностью в настольном интерфейсе PyQt6. Поддерживаются SQLite и PostgreSQL; инструкции по запуску и архитектуре — ниже.
+
+**EN.** Desktop project, task, resource and report management in a PyQt6 UI. SQLite and PostgreSQL are supported; see the original setup and architecture guide below.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/project-management-system)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # Project Management System / Система управления проектами
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
