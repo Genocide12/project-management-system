@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Project Management System — project cover" width="100%"></p>
+
+# Project Management System
+
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/Genocide12/project-management-system/releases) · [Issues](https://github.com/Genocide12/project-management-system/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Управление проектами, задачами, ресурсами и отчётностью в настольном интерфейсе PyQt6. Поддерживаются SQLite и PostgreSQL; инструкции по запуску и архитектуре — ниже.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Desktop project, task, resource and report management in a PyQt6 UI. SQLite and PostgreSQL are supported; see the original setup and architecture guide below.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
